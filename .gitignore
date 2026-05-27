@@ -1,0 +1,11 @@
+# Executables
+*.exe
+*.o
+
+# Dev-C++ temporary/layout files
+*.layout
+Makefile.win
+
+# OS generated files
+.DS_Store
+Thumbs.db

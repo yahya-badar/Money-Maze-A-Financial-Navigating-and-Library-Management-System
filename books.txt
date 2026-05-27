@@ -1,0 +1,72 @@
+id:1
+title:The Great Gatsby
+author:F. Scott Fitzgerald
+is_available:1
+issued_to:
+issued_email:
+issue_date:
+---
+id:2
+title:1984
+author:George Orwell
+is_available:1
+issued_to:
+issued_email:
+issue_date:
+---
+id:3
+title:To Kill a Mockingbird
+author:Harper Lee
+is_available:1
+issued_to:
+issued_email:
+issue_date:
+---
+id:4
+title:Pride and Prejudice
+author:Jane Austen
+is_available:1
+issued_to:
+issued_email:
+issue_date:
+---
+id:5
+title:The Catcher in the Rye
+author:J.D. Salinger
+is_available:1
+issued_to:
+issued_email:
+issue_date:
+---
+id:6
+title:Harry Potter and the Philosopher's Stone
+author:J.K. Rowling
+is_available:1
+issued_to:
+issued_email:
+issue_date:
+---
+id:7
+title:The Hobbit
+author:J.R.R. Tolkien
+is_available:1
+issued_to:
+issued_email:
+issue_date:
+---
+id:8
+title:machivellian code
+author:machivelli
+is_available:0
+issued_to:ibrahim
+issued_email:ibrahim@gmail.com
+issue_date:Tue Feb 03 09:47:30 2026
+---
+id:9
+title:
+author:
+is_available:1
+issued_to:
+issued_email:
+issue_date:
+---

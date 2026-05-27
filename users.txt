@@ -1,0 +1,96 @@
+id:1
+username:superadmin
+password:super123
+email:superadmin@bank.com
+role:admin
+created_at:Sun Jan 18 16:17:47 2026
+is_approved:1
+---
+id:2
+username:admin
+password:admin123
+email:admin@bank.com
+role:admin
+created_at:Sun Jan 18 16:17:47 2026
+is_approved:1
+---
+id:3
+username:staff
+password:staff123
+email:staff@bank.com
+role:staff
+created_at:Sun Jan 18 16:17:47 2026
+is_approved:1
+---
+id:4
+username:yahya
+password:1234
+email:yahya10badar10@gmail.com
+role:customer
+created_at:Sun Jan 18 16:19:03 2026
+is_approved:1
+---
+id:5
+username:ibii
+password:1234
+email:ibii@gmail.com
+role:admin
+created_at:Sun Jan 18 16:23:49 2026
+is_approved:1
+---
+id:6
+username:abbasi
+password:1234
+email:abbasi@gmail.com
+role:staff
+created_at:Sun Jan 18 16:24:35 2026
+is_approved:1
+---
+id:7
+username:ibrahim
+password:1234
+email:ibrahim@gmail.com
+role:staff
+created_at:Sun Jan 18 16:31:10 2026
+is_approved:1
+---
+id:8
+username:lucy
+password:1234
+email:lucy@gmail.com
+role:customer
+created_at:Tue Feb 03 09:22:19 2026
+is_approved:1
+---
+id:9
+username:ali
+password:1234
+email:ali@gmail.com
+role:admin
+created_at:Tue Feb 03 09:23:50 2026
+is_approved:1
+---
+id:10
+username:ahmad
+password:1234
+email:ahmad@gmail.com
+role:staff
+created_at:Tue Feb 03 09:24:42 2026
+is_approved:1
+---
+id:11
+username:taha
+password:1234
+email:taha@gmail.com
+role:customer
+created_at:Tue Feb 03 10:52:59 2026
+is_approved:1
+---
+id:12
+username:ibrahimkhan
+password:1234
+email:ibrahimkhan@gmail.com
+role:admin
+created_at:Tue Feb 03 10:53:53 2026
+is_approved:1
+---

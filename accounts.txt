@@ -1,0 +1,9 @@
+account_number:1
+user_id:4
+name:yahya
+cnic:1234567891234
+pin:1234
+balance:308.00
+account_type:current
+created_at:Sun Jan 18 16:26:27 2026
+---

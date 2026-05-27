@@ -1,0 +1,91 @@
+id:1
+account_number:1
+type:ACCOUNT CREATION (by Admin)
+amount:500.00
+balance_after:500.00
+timestamp:Sun Jan 18 16:26:27 2026
+---
+id:2
+account_number:1
+type:DEPOSIT
+amount:230.00
+balance_after:730.00
+timestamp:Sun Jan 18 16:32:31 2026
+---
+id:3
+account_number:1
+type:WITHDRAWAL
+amount:-120.00
+balance_after:610.00
+timestamp:Sun Jan 18 16:32:39 2026
+---
+id:4
+account_number:1
+type:ATM WITHDRAWAL (Public)
+amount:-12.00
+balance_after:598.00
+timestamp:Sun Jan 18 16:35:22 2026
+---
+id:5
+account_number:1
+type:ATM WITHDRAWAL
+amount:-120.00
+balance_after:478.00
+timestamp:Mon Feb 02 13:03:46 2026
+---
+id:6
+account_number:1
+type:DEPOSIT
+amount:50.00
+balance_after:528.00
+timestamp:Tue Feb 03 09:26:24 2026
+---
+id:7
+account_number:1
+type:WITHDRAWAL
+amount:-100.00
+balance_after:428.00
+timestamp:Tue Feb 03 09:27:27 2026
+---
+id:8
+account_number:1
+type:DEPOSIT
+amount:300.00
+balance_after:728.00
+timestamp:Tue Feb 03 09:35:29 2026
+---
+id:9
+account_number:1
+type:WITHDRAWAL
+amount:-200.00
+balance_after:528.00
+timestamp:Tue Feb 03 09:35:48 2026
+---
+id:10
+account_number:1
+type:ATM WITHDRAWAL (Public)
+amount:-300.00
+balance_after:228.00
+timestamp:Tue Feb 03 09:57:21 2026
+---
+id:11
+account_number:1
+type:ATM WITHDRAWAL (Public)
+amount:-20.00
+balance_after:208.00
+timestamp:Tue Feb 03 09:57:42 2026
+---
+id:12
+account_number:1
+type:DEPOSIT
+amount:200.00
+balance_after:408.00
+timestamp:Tue Feb 03 10:54:37 2026
+---
+id:13
+account_number:1
+type:WITHDRAWAL
+amount:-100.00
+balance_after:308.00
+timestamp:Tue Feb 03 10:54:55 2026
+---
